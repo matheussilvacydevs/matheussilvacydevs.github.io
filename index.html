@@ -1,1 +1,388 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Matheus Silva</title><body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#0d1b22;color:#eef3f2;font:16px system-ui">Portfólio no ar em instantes.</body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Silva, DevOps e Cloud em Manaus</title>
+<meta name="description" content="Projetos que estão no ar, com os dois lados à mostra: o que as pessoas usam e a infraestrutura que mantém cada um funcionando.">
+<meta name="theme-color" content="#0d181d">
+<link rel="canonical" href="https://matheussilvacydevs.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://matheussilvacydevs.github.io/">
+<link rel="alternate" hreflang="en" href="https://matheussilvacydevs.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://matheussilvacydevs.github.io/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icone-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matheus Silva, DevOps e Cloud em Manaus">
+<meta property="og:description" content="Projetos que estão no ar, com os dois lados à mostra: o que as pessoas usam e a infraestrutura que mantém cada um funcionando.">
+<meta property="og:url" content="https://matheussilvacydevs.github.io/">
+<meta property="og:image" content="https://matheussilvacydevs.github.io/img/cartao-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css?v=8a5324b50d">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Matheus Silva","alternateName":"Matheus Gonçalves da Silva","url":"https://matheussilvacydevs.github.io/","jobTitle":"DevOps e Cloud","address":{"@type":"PostalAddress","addressLocality":"Manaus","addressRegion":"AM","addressCountry":"BR"},"sameAs":["https://github.com/matheussilvacydevs","https://www.linkedin.com/in/devstudding/"],"knowsAbout":["DevOps","Cloud","CI/CD","Docker","Linux","Node.js"]}</script>
+</head>
+<body>
+<a class="pular" href="#projetos">Ir para o conteúdo</a>
+<header class="capa" id="topo">
+  <div class="agua" aria-hidden="true"><canvas id="rio"></canvas></div>
+  <svg class="nome-rio rio-1" viewBox="0 0 360 90" aria-hidden="true"><path id="c1" fill="none" d="M4 78C90 34 190 28 356 40"/><text font-size="34"><textPath href="#c1">Rio Negro</textPath></text></svg>
+  <svg class="nome-rio rio-2" viewBox="0 0 520 150" aria-hidden="true"><path id="c2" fill="none" d="M4 60C130 128 310 132 516 40"/><text font-size="44"><textPath href="#c2">Rio Solimões</textPath></text></svg>
+  <div class="topo">
+    <a class="marca" href="#topo"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c79f73"/><path d="M17.5 1.100A15 15 0 1 0 15 31c5.2-3.4 6.8-6.8 5.2-10.4-1.3-2.9-5-3.6-4.8-6.6.2-2.7 3.6-2.6 4.7-5.5.9-2.5-.3-5.3-2.6-7.400Z" fill="#14252c" stroke="#f4efe6" stroke-width="1.4" stroke-linejoin="round"/></svg>Matheus Silva</a>
+    <div class="atalhos">
+      <nav aria-label="Seções"><a href="#projetos">Projetos</a><a href="#codigo">Código</a><a href="#todos">Todos</a><a href="#contato">Contato</a></nav>
+      <a class="idioma" href="/en/" hreflang="en" lang="en">English</a>
+    </div>
+  </div>
+  <div class="capa-corpo">
+    <div>
+      <h1>Matheus Silva</h1>
+      <p class="papel">DevOps e Cloud em Manaus</p>
+      <p class="frase">Eu faço o sistema, coloco no ar e cuido para ele continuar lá. Pipeline, container, servidor Linux e nuvem.</p>
+      <div class="botoes"><a class="botao botao-cheio" href="#projetos">Ver os projetos</a><a class="botao botao-linha" href="#contato">Falar comigo</a></div>
+      <p class="vaga">Aberto a vagas de DevOps, Cloud e SRE</p>
+    </div>
+    <div class="lenda claro"><p class="local">Encontro das Águas, 3°08′ S 59°54′ O</p><p>Em Manaus, o Rio Negro e o Solimões correm lado a lado por uns 6 km sem se misturar. Este site segue a mesma ideia: no lado escuro está o que mantém cada projeto no ar, no lado claro está o que as pessoas usam.</p></div>
+  </div>
+</header>
+<main>
+  <div class="margens">
+    <div class="leito" aria-hidden="true"><div class="barco"><svg viewBox="0 0 60 190" aria-hidden="true">
+  <defs><linearGradient id="rastro" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f4efe6" stop-opacity="0"/><stop offset="1" stop-color="#f4efe6" stop-opacity=".8"/></linearGradient></defs>
+  <path d="M24 106C22 70 15 34 3 4c13 22 22 52 25 88l2 14 2-14c3-36 12-66 25-88-12 30-19 66-21 102Z" fill="url(#rastro)" opacity=".75"/>
+  <path d="M30 96C29 62 30 40 30 16" fill="none" stroke="url(#rastro)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+  <path d="M21 102q-4 1-4 6c0 27 3 52 13 76 10-24 13-49 13-76q0-5-4-6-9-2-18 0Z" fill="#0a1216" opacity=".45" transform="translate(3 4)"/>
+  <path d="M21 101q-4 1-4 6c0 27 3 52 13 76 10-24 13-49 13-76q0-5-4-6-9-2-18 0Z" fill="#fbf8f2"/>
+  <path d="M22 144c1 10 4 20 8 29 4-9 7-19 8-29Z" fill="#a8774a"/>
+  <path d="M21.500 105h17q1.500 0 1.500 2c0 14-.6 26-2.200 37H22.200c-1.600-11-2.200-23-2.200-37q0-2 1.500-2Z" fill="#ff7c9b"/>
+  <path d="M20.200 112h19.600v6H20.200Zm.4 12h18.800l-.5 6H21.100Zm1 12h16.800l-.6 6H22.200Z" fill="#fbf8f2"/>
+  <path d="M30 105v39" stroke="#0d181d" stroke-opacity=".25"/>
+  <path d="M27 150h6l-1 7h-4Z" fill="#0d181d" opacity=".7"/>
+</svg></div></div>
+    <div class="par abertura">
+      <section class="escuro noar" aria-labelledby="t-noar">
+        <h2 id="t-noar">No ar agora</h2>
+        <p>Seu navegador pede um arquivo a cada site e marca quanto tempo ele levou para responder daí, de onde você está.</p>
+        <ul class="regua" data-medindo="medindo" data-falhou="sem resposta">
+          <li data-url="https://onibus-manaus.vercel.app" data-img="https://onibus-manaus.vercel.app/icon.png"><a href="https://onibus-manaus.vercel.app" target="_blank" rel="noopener"><span><strong>Ônibus Manaus</strong><small>Vercel</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+          <li data-url="https://zapdesk-sigma.vercel.app" data-img="https://zapdesk-sigma.vercel.app/icon.svg"><a href="https://zapdesk-sigma.vercel.app" target="_blank" rel="noopener"><span><strong>ZapDesk</strong><small>Vercel</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+          <li data-url="https://silver-wolf-site.vercel.app" data-img="https://silver-wolf-site.vercel.app/icon.svg"><a href="https://silver-wolf-site.vercel.app" target="_blank" rel="noopener"><span><strong>Silver Wolf</strong><small>Vercel</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+          <li data-url="https://amazonia-preserva.vercel.app"><a href="https://amazonia-preserva.vercel.app" target="_blank" rel="noopener"><span><strong>Amazônia Preserva</strong><small>Vercel</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+          <li data-url="https://grupopool.vercel.app" data-img="https://grupopool.vercel.app/favicon.ico"><a href="https://grupopool.vercel.app" target="_blank" rel="noopener"><span><strong>Grupo Pool</strong><small>Vercel</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+          <li data-url="https://www.vantechdobrasil.com.br" data-img="https://www.vantechdobrasil.com.br/favicon.ico"><a href="https://www.vantechdobrasil.com.br" target="_blank" rel="noopener"><span><strong>Vantech do Brasil</strong><small>domínio próprio</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+          <li data-url="https://devzplayer.github.io/furina-jogos/"><a href="https://devzplayer.github.io/furina-jogos/" target="_blank" rel="noopener"><span><strong>Furina Jogos</strong><small>GitHub Pages</small></span><span class="trilho" aria-hidden="true"><i></i></span><span class="tempo">abrir</span></a></li>
+        </ul>
+        <div class="regua-pe" hidden><button class="botao botao-linha" type="button" id="medir">Medir de novo</button><p role="status" id="resumo-ar" data-modelo="{ok} de {total} responderam às {hora}."></p></div>
+        <p class="nota">A primeira medida inclui abrir a conexão (DNS e TLS). A segunda já encontra a conexão aberta.</p>
+      </section>
+      <div class="onda vira" style="--desvio:-210px" aria-hidden="true"></div>
+      <section class="claro sobre" aria-labelledby="t-sobre">
+        <h2 id="t-sobre">Sobre mim</h2>
+        <p>Meu foco é o caminho entre o código e a produção: pipelines de CI/CD, containers, servidores Linux e serviços na nuvem. Vim do desenvolvimento (Android, back-end e web), então entendo o que estou colocando no ar.</p>
+        <p>Meu primeiro repositório é um bot de WhatsApp, de agosto de 2022. Depois vieram aplicativos Android, sites, jogos e até kernel de celular.</p>
+        <h3>Com o que eu trabalho</h3>
+        <dl class="ficha"><div><dt>Pipeline</dt><dd>GitHub Actions</dd></div><div><dt>Containers</dt><dd>Docker, Docker Compose e Caddy</dd></div><div><dt>Servidor</dt><dd>Linux, PM2 e Bash</dd></div><div><dt>Nuvem</dt><dd>Vercel, Railway, Cloudflare, Supabase e Firebase</dd></div><div><dt>Banco de dados</dt><dd>PostgreSQL, SQLite e MongoDB</dd></div><div><dt>Código</dt><dd>TypeScript, Node.js, Next.js e Kotlin</dd></div><div><dt>Estudando</dt><dd>Kubernetes, Terraform, Ansible, Prometheus e Grafana</dd></div></dl>
+      </section>
+    </div>
+    <section id="projetos" aria-labelledby="t-projetos">
+    <h2 class="so-leitor" id="t-projetos">Projetos</h2>
+    <article class="par caso" id="onibus" aria-labelledby="t-onibus">
+      <div class="escuro">
+        <p class="lado">O que mantém no ar</p>
+        <h3 id="t-onibus">Ônibus Manaus</h3>
+        <p class="resumo">Todos os ônibus de Manaus no mapa, em tempo real.</p>
+        <p class="explica">Um servidor só cuida de tudo: faz uma consulta única e atende todo mundo com ela. Ele aprende o caminho de cada linha observando os ônibus na rua e calcula a chegada pela velocidade média de cada trecho.</p>
+        <figure class="planta" role="group" aria-label="O aplicativo e o site falam com um servidor em Node.js, que aprende o caminho das linhas, calcula a chegada e guarda tudo em SQLite."><div class="planta-linha" style="--n:2"><div class="no"><b>Aplicativo</b><span>React Native e Expo</span></div><div class="no"><b>Site</b><span>Next.js na Vercel</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M25 1C25 20 50 14 50 33"/><path d="M75 1C75 20 50 14 50 33"/></svg><div class="planta-linha" style="--n:1"><div class="no"><b>Servidor</b><span>Node.js, uma consulta para todos</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 25 14 25 33"/><path d="M50 1C50 20 75 14 75 33"/></svg><div class="planta-linha" style="--n:2"><div class="no"><b>Caminho das linhas</b><span>aprendido na rua</span></div><div class="no"><b>Hora de chegada</b><span>velocidade por trecho</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M25 1C25 20 50 14 50 33"/><path d="M75 1C75 20 50 14 50 33"/></svg><div class="planta-linha" style="--n:1"><div class="no"><b>SQLite</b><span>histórico de cada trecho</span></div></div></figure>
+        <dl class="ficha"><div><dt>Mapa</dt><dd>MapLibre e Three.js</dd></div><div><dt>Telas do site</dt><dd>React, TypeScript e Tailwind</dd></div></dl>
+      </div>
+      <div class="onda" style="--desvio:-426px" aria-hidden="true"></div>
+      <div class="claro">
+        <p class="lado">O que as pessoas usam</p>
+        <div class="vitrine com-cel">
+          <div class="tela"><img src="/img/onibus-1280.webp" srcset="/img/onibus-640.webp 640w, /img/onibus-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 36rem" width="1280" height="800" alt="Página inicial do Ônibus Manaus, com a busca de rota e o mapa cheio de ônibus" loading="lazy" decoding="async"></div>
+          <div class="cel"><img src="/img/onibus-cel-640.webp" srcset="/img/onibus-cel-320.webp 320w, /img/onibus-cel-640.webp 640w" sizes="(max-width: 60rem) 30vw, 10rem" width="640" height="1313" alt="Ônibus Manaus aberto no celular" loading="lazy" decoding="async"></div>
+        </div>
+        <p class="usa">Dá para ver onde cada ônibus está, quanto falta para ele chegar na parada e qual pegar para ir de um lugar a outro. No aplicativo, os ônibus aparecem em 3D.</p>
+        <dl class="numeros"><div><dt>linhas</dt><dd>230</dd></div><div><dt>paradas</dt><dd>4.040</dd></div><div><dt>lugares</dt><dd>142 mil</dd></div><div><dt>endereços</dt><dd>385 mil</dd></div></dl>
+        <div class="botoes"><a class="botao botao-cheio" href="https://onibus-manaus.vercel.app" target="_blank" rel="noopener">Abrir o site</a></div>
+        <p class="credito">Mapa e ruas: colaboradores do OpenStreetMap (ODbL), com OpenFreeMap e OpenMapTiles. Lugares: Overture Maps. Endereços: IBGE. Projeto independente, sem ligação com a Prefeitura de Manaus, o IMMU ou as empresas de ônibus.</p>
+      </div>
+      <div class="onda vira" style="--desvio:-678px" aria-hidden="true"></div>
+    </article>
+    <article class="par caso" id="zapdesk" aria-labelledby="t-zapdesk">
+      <div class="escuro">
+        <p class="lado">O que mantém no ar</p>
+        <h3 id="t-zapdesk">ZapDesk</h3>
+        <p class="resumo">Atendimento de provedor de internet pelo WhatsApp, com vários atendentes no mesmo número.</p>
+        <p class="explica">A Vercel não mantém processo ligado, e a conexão com o WhatsApp precisa ficar aberta o dia inteiro. Então dividi em dois: o painel fica na Vercel e a conexão mora num container com disco próprio.</p>
+        <figure class="planta" role="group" aria-label="O navegador do atendente fala com o painel na Vercel e com o worker em Docker. Os dois usam o PostgreSQL no Neon, e só o worker fala com o WhatsApp."><div class="planta-linha" style="--n:1"><div class="no fora"><b>Atendente</b><span>no navegador</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 25 14 25 33"/><path d="M50 1C50 20 75 14 75 33"/></svg><div class="planta-linha" style="--n:2"><div class="no"><b>Painel</b><span>Next.js na Vercel</span></div><div class="no"><b>Worker</b><span>container Docker</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M25 1C25 20 25 14 25 33"/><path d="M75 1C75 20 25 14 25 33"/><path d="M75 1C75 20 75 14 75 33"/></svg><div class="planta-linha" style="--n:2"><div class="no"><b>PostgreSQL</b><span>Neon, com Prisma</span></div><div class="no fora"><b>WhatsApp</b><span>conexão sempre aberta</span></div></div></figure>
+        <dl class="ficha"><div><dt>Imagem</dt><dd>Um Dockerfile, dois modos: completo ou só o worker</dd></div><div><dt>Deploy</dt><dd>Railway, ou qualquer VPS com Docker Compose</dd></div><div><dt>HTTPS</dt><dd>O Caddy tira e renova o certificado sozinho</dd></div><div><dt>Se cair</dt><dd>O /health é consultado e o container volta sozinho</dd></div></dl>
+      </div>
+      <div class="onda" style="--desvio:-497px" aria-hidden="true"></div>
+      <div class="claro">
+        <p class="lado">O que as pessoas usam</p>
+        <div class="vitrine com-cel">
+          <div class="tela"><img src="/img/zapdesk-1280.webp" srcset="/img/zapdesk-640.webp 640w, /img/zapdesk-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 36rem" width="1280" height="746" alt="Página do ZapDesk com a tela de atendimento: lista de conversas e chatbot respondendo" loading="lazy" decoding="async"></div>
+          <div class="cel"><img src="/img/zapdesk-cel-640.webp" srcset="/img/zapdesk-cel-320.webp 320w, /img/zapdesk-cel-640.webp 640w" sizes="(max-width: 60rem) 30vw, 10rem" width="640" height="1313" alt="ZapDesk aberto no celular" loading="lazy" decoding="async"></div>
+        </div>
+        <p class="usa">Fila por setor, transferência entre atendentes, chatbot com menu editável e segunda via do boleto puxada do sistema do provedor (IXC ou SGP).</p>
+        
+        <div class="botoes"><a class="botao botao-cheio" href="https://zapdesk-sigma.vercel.app" target="_blank" rel="noopener">Ver a demonstração</a><a class="botao botao-linha" href="https://github.com/matheussilvacydevs/zapdesk" target="_blank" rel="noopener">Ver o código</a></div>
+        
+      </div>
+      <div class="onda vira" style="--desvio:-791px" aria-hidden="true"></div>
+    </article>
+    <article class="par caso" id="silver" aria-labelledby="t-silver">
+      <div class="escuro">
+        <p class="lado">O que mantém no ar</p>
+        <h3 id="t-silver">Silver Wolf</h3>
+        <p class="resumo">Bot de WhatsApp com mais de 200 comandos, ligado dia e noite.</p>
+        <p class="explica">Roda num servidor Linux com cada parte num processo separado: se uma cai, as outras seguem e o PM2 sobe a que caiu. Quando o WhatsApp para de entregar mensagens sem avisar, o bot percebe e reconecta sozinho.</p>
+        <figure class="planta" role="group" aria-label="O WhatsApp fala com o bot em Node.js. Ao lado dele rodam, em processos separados, o serviço de áudio, a API e um vigia que acompanha tudo."><div class="planta-linha" style="--n:1"><div class="no fora"><b>WhatsApp</b><span>mensagens dos grupos</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 50 14 50 33"/></svg><div class="planta-linha" style="--n:1"><div class="no"><b>Bot</b><span>Node.js no PM2</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 16.67 14 16.67 33"/><path d="M50 1C50 20 50 14 50 33"/><path d="M50 1C50 20 83.33 14 83.33 33"/></svg><div class="planta-linha" style="--n:3"><div class="no"><b>Áudio</b><span>processo à parte</span></div><div class="no"><b>API</b><span>túnel da Cloudflare</span></div><div class="no"><b>Vigia</b><span>acompanha o bot</span></div></div></figure>
+        <dl class="ficha"><div><dt>Servidor</dt><dd>VPS Linux</dd></div><div><dt>Medição</dt><dd>Mensagem que passa de 300 ms vai para o log com o tempo</dd></div><div><dt>Site</dt><dd>Next.js na Vercel</dd></div></dl>
+      </div>
+      <div class="onda" style="--desvio:-426px" aria-hidden="true"></div>
+      <div class="claro">
+        <p class="lado">O que as pessoas usam</p>
+        <div class="vitrine com-cel">
+          <div class="tela"><img src="/img/silver-1280.webp" srcset="/img/silver-640.webp 640w, /img/silver-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 36rem" width="1280" height="800" alt="Catálogo no site da Silver Wolf: busca, categorias e a lista dos 207 comandos" loading="lazy" decoding="async"></div>
+          <div class="cel"><img src="/img/silver-cel-640.webp" srcset="/img/silver-cel-320.webp 320w, /img/silver-cel-640.webp 640w" sizes="(max-width: 60rem) 30vw, 10rem" width="640" height="1313" alt="O catálogo de comandos aberto no celular" loading="lazy" decoding="async"></div>
+        </div>
+        <p class="usa">Figurinhas com som, música, downloads, jogos e moderação de grupo, tudo por comando. O site mostra o catálogo completo.</p>
+        
+        <div class="botoes"><a class="botao botao-cheio" href="https://silver-wolf-site.vercel.app" target="_blank" rel="noopener">Abrir o site</a><span class="fechado">Código fechado</span></div>
+        
+      </div>
+      <div class="onda vira" style="--desvio:-678px" aria-hidden="true"></div>
+    </article>
+    <article class="par caso" id="celestia" aria-labelledby="t-celestia">
+      <div class="escuro">
+        <p class="lado">O que mantém no ar</p>
+        <h3 id="t-celestia">Celestia</h3>
+        <p class="resumo">Biblioteca de WhatsApp para Node.js que se publica sozinha no npm.</p>
+        <p class="explica">De hora em hora, um workflow compara a versão do código com a do npm. Se for nova, ele instala, compila, roda os testes e publica. Se não for, termina sem mexer em nada.</p>
+        <figure class="planta" role="group" aria-label="O código no GitHub é lido de hora em hora por um workflow, que instala, compila, testa e publica no npm."><div class="planta-linha" style="--n:1"><div class="no"><b>Código</b><span>repositório da Celestia</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 50 14 50 33"/></svg><div class="planta-linha" style="--n:1"><div class="no"><b>GitHub Actions</b><span>essa versão já está no npm?</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 16.67 14 16.67 33"/><path d="M50 1C50 20 50 14 50 33"/><path d="M50 1C50 20 83.33 14 83.33 33"/></svg><div class="planta-linha" style="--n:3"><div class="no"><b>Instala</b><span>npm ci</span></div><div class="no"><b>Compila</b><span>TypeScript</span></div><div class="no"><b>Testa</b><span>Jest</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M16.67 1C16.67 20 50 14 50 33"/><path d="M50 1C50 20 50 14 50 33"/><path d="M83.33 1C83.33 20 50 14 50 33"/></svg><div class="planta-linha" style="--n:1"><div class="no fora"><b>npm</b><span>celestia-baileys</span></div></div></figure>
+        <dl class="ficha"><div><dt>Gatilho</dt><dd>De hora em hora, ou na mão</dd></div><div><dt>Trava</dt><dd>Uma execução por vez, no máximo 20 minutos</dd></div><div><dt>Se o teste falhar</dt><dd>Nada é publicado</dd></div><div><dt>Segredo</dt><dd>O token do npm fica no cofre do GitHub</dd></div></dl>
+      </div>
+      <div class="onda" style="--desvio:-568px" aria-hidden="true"></div>
+      <div class="claro">
+        <p class="lado">O que as pessoas usam</p>
+        <pre class="instala"><code translate="no">npm install celestia-baileys
+
+<span class="c-chave">import</span> makeCelestiaSocket, {
+  useMultiFileAuthState,
+} <span class="c-chave">from</span> <span class="c-texto">'celestia-baileys'</span>
+
+<span class="c-chave">const</span> { state } =
+  <span class="c-chave">await</span> useMultiFileAuthState(<span class="c-texto">'auth'</span>)
+<span class="c-chave">const</span> sock =
+  makeCelestiaSocket({ auth: state })</code></pre>
+        <p class="usa">É um fork da Baileys com botões, listas, álbuns, carrossel e pacote de figurinhas. O núcleo do protocolo continua sendo o deles.</p>
+        
+        <div class="botoes"><a class="botao botao-cheio" href="https://www.npmjs.com/package/celestia-baileys" target="_blank" rel="noopener">Ver no npm</a><a class="botao botao-linha" href="https://github.com/matheussilvacydevs/celestia" target="_blank" rel="noopener">Ver o código</a><a class="botao botao-linha" href="https://github.com/DevzPlayer/celestia-publisher/blob/main/.github/workflows/publicar.yml" target="_blank" rel="noopener">Ver o workflow</a></div>
+        
+      </div>
+      <div class="onda vira" style="--desvio:-904px" aria-hidden="true"></div>
+    </article>
+    <article class="par caso" id="society" aria-labelledby="t-society">
+      <div class="escuro">
+        <p class="lado">O que mantém no ar</p>
+        <h3 id="t-society">Society Bots</h3>
+        <p class="resumo">Um aplicativo Android para criar e controlar bots que rodam no servidor.</p>
+        <p class="explica">O que pediria terminal e SSH vira botão no celular. A API liga, reinicia e para cada bot como um processo separado e mostra os logs na tela.</p>
+        <figure class="planta" role="group" aria-label="O aplicativo em Kotlin fala com a API em Node.js, que confere o login no Firebase e controla os processos dos bots."><div class="planta-linha" style="--n:1"><div class="no"><b>Aplicativo</b><span>Kotlin e Compose</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 50 14 50 33"/></svg><div class="planta-linha" style="--n:1"><div class="no"><b>API</b><span>Node.js</span></div></div><svg class="fio" viewBox="0 0 100 34" preserveAspectRatio="none" aria-hidden="true"><path d="M50 1C50 20 25 14 25 33"/><path d="M50 1C50 20 75 14 75 33"/></svg><div class="planta-linha" style="--n:2"><div class="no fora"><b>Firebase</b><span>login e dados</span></div><div class="no"><b>Bots</b><span>um processo cada, com log</span></div></div></figure>
+        <dl class="ficha"><div><dt>Login</dt><dd>Firebase Auth, com o token conferido no servidor</dd></div><div><dt>Dados</dt><dd>Cloud Firestore</dd></div><div><dt>Projeto importado</dt><dd>Caminho suspeito ou arquivo grande demais é barrado antes de extrair</dd></div></dl>
+      </div>
+      <div class="onda" style="--desvio:-497px" aria-hidden="true"></div>
+      <div class="claro">
+        <p class="lado">O que as pessoas usam</p>
+        <div class="abre"><img src="/img/society-640.webp" srcset="/img/society-320.webp 320w, /img/society-640.webp 640w" sizes="15rem" width="640" height="640" alt="Tela de abertura do aplicativo Society Bots" loading="lazy" decoding="async"></div>
+        <p class="usa">Pelo celular dá para criar o bot, parear o WhatsApp por QR Code ou código, trocar comandos e acompanhar os logs. O aplicativo avisa quando sai versão nova.</p>
+        
+        <div class="botoes"><a class="botao botao-cheio" href="https://github.com/matheussilvacydevs/SocietyBots/releases/latest" target="_blank" rel="noopener">Baixar o APK 1.1.3</a><a class="botao botao-linha" href="https://github.com/matheussilvacydevs/SocietyBots" target="_blank" rel="noopener">Ver o código</a></div>
+        
+      </div>
+      <div class="onda vira" style="--desvio:-791px" aria-hidden="true"></div>
+    </article>
+    </section>
+  </div>
+  <div class="curva" aria-hidden="true"></div>
+  <section class="faixa codigos" id="codigo" aria-labelledby="t-codigo">
+    <div class="faixa-topo"><h2 id="t-codigo">Direto ao código</h2><p>Trechos copiados dos meus repositórios públicos. O link abre o arquivo inteiro no GitHub.</p></div>
+    <div class="abas"><div class="abas-lista" role="tablist" aria-label="Arquivos"><button class="aba" type="button" role="tab" id="aba-publicar" aria-controls="painel-publicar" aria-selected="true"><b>Publicar sozinho</b><span>publicar.yml</span></button><button class="aba" type="button" role="tab" id="aba-dockerfile" aria-controls="painel-dockerfile" aria-selected="false" tabindex="-1"><b>Um container, dois modos</b><span>Dockerfile</span></button><button class="aba" type="button" role="tab" id="aba-compose" aria-controls="painel-compose" aria-selected="false" tabindex="-1"><b>Servidor com HTTPS</b><span>docker-compose.yml</span></button><button class="aba" type="button" role="tab" id="aba-railway" aria-controls="painel-railway" aria-selected="false" tabindex="-1"><b>Checar e reiniciar</b><span>railway.json</span></button><button class="aba" type="button" role="tab" id="aba-kernel" aria-controls="painel-kernel" aria-selected="false" tabindex="-1"><b>Kernel no Actions</b><span>build-kernel.yml</span></button></div><div><div class="painel" role="tabpanel" id="painel-publicar" aria-labelledby="aba-publicar">
+        <p>Só segue para instalar, compilar e testar quando a versão ainda não está no npm.</p>
+        <div class="arquivo">
+          <div class="arquivo-topo"><span>celestia-publisher/.github/workflows/publicar.yml</span><a href="https://github.com/DevzPlayer/celestia-publisher/blob/main/.github/workflows/publicar.yml#L35-L59" target="_blank" rel="noopener">Abrir no GitHub<span class="so-leitor">: Publicar sozinho</span></a></div>
+          <pre tabindex="0"><code translate="no">- <span class="c-chave">name</span>: Ver se a versão já está no npm
+  <span class="c-chave">id</span>: versao
+  <span class="c-chave">run</span>: |
+    NOME=$(node -p &quot;require('./package.json').name&quot;)
+    VERSAO=$(node -p &quot;require('./package.json').version&quot;)
+    <span class="c-ordem">echo</span> &quot;versao=$VERSAO&quot; &gt;&gt; &quot;$GITHUB_OUTPUT&quot;
+    <span class="c-ordem">if</span> npm view &quot;$NOME@$VERSAO&quot; version &gt;/dev/null 2&gt;&amp;1; <span class="c-ordem">then</span>
+      <span class="c-ordem">echo</span> &quot;$NOME@$VERSAO já publicado, nada a fazer.&quot;
+      <span class="c-ordem">echo</span> &quot;publicar=false&quot; &gt;&gt; &quot;$GITHUB_OUTPUT&quot;
+    <span class="c-ordem">else</span>
+      <span class="c-ordem">echo</span> &quot;$NOME@$VERSAO ainda não está no npm, vou publicar.&quot;
+      <span class="c-ordem">echo</span> &quot;publicar=true&quot; &gt;&gt; &quot;$GITHUB_OUTPUT&quot;
+    <span class="c-ordem">fi</span>
+
+- <span class="c-chave">name</span>: Instalar dependências
+  <span class="c-chave">if</span>: steps.versao.outputs.publicar == 'true'
+  <span class="c-chave">run</span>: npm ci --ignore-scripts
+
+- <span class="c-chave">name</span>: Build
+  <span class="c-chave">if</span>: steps.versao.outputs.publicar == 'true'
+  <span class="c-chave">run</span>: npm run build
+
+- <span class="c-chave">name</span>: Testes
+  <span class="c-chave">if</span>: steps.versao.outputs.publicar == 'true'
+  <span class="c-chave">run</span>: npm test</code></pre>
+        </div>
+      </div><div class="painel" role="tabpanel" id="painel-dockerfile" aria-labelledby="aba-dockerfile" data-fecha>
+        <p>O mesmo Dockerfile gera o sistema completo ou só o worker que segura a conexão.</p>
+        <div class="arquivo">
+          <div class="arquivo-topo"><span>zapdesk/Dockerfile</span><a href="https://github.com/matheussilvacydevs/zapdesk/blob/main/Dockerfile#L1-L13" target="_blank" rel="noopener">Abrir no GitHub<span class="so-leitor">: Um container, dois modos</span></a></div>
+          <pre tabindex="0"><code translate="no"><span class="c-chave">FROM</span> node:24-slim
+<span class="c-chave">WORKDIR</span> /app
+<span class="c-chave">RUN</span> apt-get update &amp;&amp; apt-get install -y --no-install-recommends openssl ca-certificates &amp;&amp; rm -rf /var/lib/apt/lists/*
+<span class="c-chave">COPY</span> package.json package-lock.json ./
+<span class="c-chave">COPY</span> prisma ./prisma
+<span class="c-chave">RUN</span> npm ci --include=dev
+<span class="c-chave">COPY</span> . .
+<span class="c-nota"># APP_MODE=worker =&gt; só WhatsApp + tempo real (painel na Vercel); sem build do Next</span>
+<span class="c-chave">ARG</span> APP_MODE=full
+<span class="c-chave">ENV</span> APP_MODE=$APP_MODE
+<span class="c-chave">RUN</span> if [ &quot;$APP_MODE&quot; != &quot;worker&quot; ]; then npx next build; fi
+<span class="c-chave">ENV</span> NODE_ENV=production STORAGE_DIR=/data
+<span class="c-chave">EXPOSE</span> 3000</code></pre>
+        </div>
+      </div><div class="painel" role="tabpanel" id="painel-compose" aria-labelledby="aba-compose" data-fecha>
+        <p>Um comando sobe o worker e o Caddy, que cuida do certificado.</p>
+        <div class="arquivo">
+          <div class="arquivo-topo"><span>zapdesk/deploy/worker/docker-compose.yml</span><a href="https://github.com/matheussilvacydevs/zapdesk/blob/main/deploy/worker/docker-compose.yml#L3-L30" target="_blank" rel="noopener">Abrir no GitHub<span class="so-leitor">: Servidor com HTTPS</span></a></div>
+          <pre tabindex="0"><code translate="no"><span class="c-chave">services</span>:
+  <span class="c-chave">worker</span>:
+    <span class="c-chave">build</span>:
+      <span class="c-chave">context</span>: ../..
+      <span class="c-chave">args</span>:
+        <span class="c-chave">APP_MODE</span>: worker
+    <span class="c-chave">restart</span>: always
+<span class="c-nota">…</span>
+<span class="c-nota">  # HTTPS automático (Let's Encrypt). Precisa das portas 80 e 443 livres e abertas no servidor.</span>
+  <span class="c-chave">caddy</span>:
+    <span class="c-chave">image</span>: caddy:2
+    <span class="c-chave">restart</span>: always
+    <span class="c-chave">depends_on</span>: [worker]
+    <span class="c-chave">ports</span>:
+      - &quot;80:80&quot;
+      - &quot;443:443&quot;
+    <span class="c-chave">command</span>: caddy reverse-proxy --from ${WORKER_DOMAIN:?defina WORKER_DOMAIN no .env} --to worker:4000
+    <span class="c-chave">volumes</span>:
+      - caddy_data:/data</code></pre>
+        </div>
+      </div><div class="painel" role="tabpanel" id="painel-railway" aria-labelledby="aba-railway" data-fecha>
+        <p>O Railway consulta o /health e reinicia o container quando ele falha.</p>
+        <div class="arquivo">
+          <div class="arquivo-topo"><span>zapdesk/railway.json</span><a href="https://github.com/matheussilvacydevs/zapdesk/blob/main/railway.json#L1-L9" target="_blank" rel="noopener">Abrir no GitHub<span class="so-leitor">: Checar e reiniciar</span></a></div>
+          <pre tabindex="0"><code translate="no">{
+  <span class="c-chave">&quot;$schema&quot;</span>: <span class="c-texto">&quot;https://railway.com/railway.schema.json&quot;</span>,
+  <span class="c-chave">&quot;build&quot;</span>: { <span class="c-chave">&quot;builder&quot;</span>: <span class="c-texto">&quot;DOCKERFILE&quot;</span>, <span class="c-chave">&quot;dockerfilePath&quot;</span>: <span class="c-texto">&quot;Dockerfile&quot;</span> },
+  <span class="c-chave">&quot;deploy&quot;</span>: {
+    <span class="c-chave">&quot;healthcheckPath&quot;</span>: <span class="c-texto">&quot;/health&quot;</span>,
+    <span class="c-chave">&quot;healthcheckTimeout&quot;</span>: 300,
+    <span class="c-chave">&quot;restartPolicyType&quot;</span>: <span class="c-texto">&quot;ON_FAILURE&quot;</span>
+  }
+}</code></pre>
+        </div>
+      </div><div class="painel" role="tabpanel" id="painel-kernel" aria-labelledby="aba-kernel" data-fecha>
+        <p>A máquina do GitHub vem com pouco espaço e memória: o workflow libera disco e cria 8 GB de swap antes de compilar.</p>
+        <div class="arquivo">
+          <div class="arquivo-topo"><span>SM-M556B_14_KERNEL-KERNELSU-NEXT/.github/workflows/build-kernel.yml</span><a href="https://github.com/matheussilvacydevs/SM-M556B_14_KERNEL-KERNELSU-NEXT/blob/main/.github/workflows/build-kernel.yml#L16-L42" target="_blank" rel="noopener">Abrir no GitHub<span class="so-leitor">: Kernel no Actions</span></a></div>
+          <pre tabindex="0"><code translate="no"><span class="c-nota"># 1️⃣ LIMPEZA DE DISCO</span>
+- <span class="c-chave">name</span>: Free Disk Space
+  <span class="c-chave">uses</span>: jlumbroso/free-disk-space@main
+  <span class="c-chave">with</span>:
+    <span class="c-chave">tool-cache</span>: true
+    <span class="c-chave">android</span>: true
+    <span class="c-chave">dotnet</span>: true
+    <span class="c-chave">haskell</span>: true
+    <span class="c-chave">large-packages</span>: true
+    <span class="c-chave">docker-images</span>: true
+    <span class="c-chave">swap-storage</span>: true
+
+<span class="c-nota"># 3️⃣ SWAP</span>
+- <span class="c-chave">name</span>: Setup Swap (8GB)
+  <span class="c-chave">run</span>: |
+    <span class="c-ordem">sudo</span> fallocate -l 8G /swapfile
+    <span class="c-ordem">sudo</span> chmod 600 /swapfile
+    <span class="c-ordem">sudo</span> mkswap /swapfile
+    <span class="c-ordem">sudo</span> swapon /swapfile
+    free -h</code></pre>
+        </div>
+      </div></div></div>
+  </section>
+  <section class="faixa areia claro todos" id="todos" aria-labelledby="t-todos">
+    <svg class="margem-solta" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4efe6" d="M0 72V41c96-19 171-28 268-21 118 8 190 38 318 34 131-4 188-46 322-46 120 0 181 32 291 33 96 1 160-17 241-32v63Z"/></svg>
+    <div class="faixa-topo"><h2 id="t-todos">Todos os projetos</h2><p>Escolha uma tecnologia para ver só os projetos que usam ela.</p></div>
+    <div class="filtros" role="group" aria-label="Filtrar por tecnologia"><button class="filtro" type="button" data-f="" aria-pressed="true">Todos<sup>39</sup></button><button class="filtro" type="button" data-f="Docker" aria-pressed="false">Docker<sup>3</sup></button><button class="filtro" type="button" data-f="GitHub Actions" aria-pressed="false">GitHub Actions<sup>6</sup></button><button class="filtro" type="button" data-f="Linux" aria-pressed="false">Linux<sup>4</sup></button><button class="filtro" type="button" data-f="PM2" aria-pressed="false">PM2<sup>3</sup></button><button class="filtro" type="button" data-f="Vercel" aria-pressed="false">Vercel<sup>7</sup></button><button class="filtro" type="button" data-f="Railway" aria-pressed="false">Railway<sup>1</sup></button><button class="filtro" type="button" data-f="Cloudflare" aria-pressed="false">Cloudflare<sup>1</sup></button><button class="filtro" type="button" data-f="PostgreSQL" aria-pressed="false">PostgreSQL<sup>6</sup></button><button class="filtro" type="button" data-f="Supabase" aria-pressed="false">Supabase<sup>3</sup></button><button class="filtro" type="button" data-f="Firebase" aria-pressed="false">Firebase<sup>5</sup></button><button class="filtro" type="button" data-f="Bash" aria-pressed="false">Bash<sup>6</sup></button><button class="filtro" type="button" data-f="Node.js" aria-pressed="false">Node.js<sup>14</sup></button><button class="filtro" type="button" data-f="TypeScript" aria-pressed="false">TypeScript<sup>10</sup></button><button class="filtro" type="button" data-f="Next.js" aria-pressed="false">Next.js<sup>11</sup></button><button class="filtro" type="button" data-f="Android" aria-pressed="false">Android<sup>11</sup></button><button class="filtro" type="button" data-f="Kotlin" aria-pressed="false">Kotlin<sup>3</sup></button></div>
+    <p class="conta" role="status" data-varios="{n} projetos" data-um="1 projeto">39 projetos</p>
+    <ul class="lista">
+      <li data-tec="Node.js|SQLite|Next.js|TypeScript|React Native|Android|Vercel"><h3>Ônibus Manaus<span>2026</span></h3><p>Mapa dos ônibus de Manaus em tempo real, com aplicativo Android e site.</p><div class="pe"><span class="tec">Node.js, SQLite, Next.js, TypeScript, React Native, Android, Vercel</span><span class="vai"><a href="https://onibus-manaus.vercel.app" target="_blank" rel="noopener">Site<span class="so-leitor"> de Ônibus Manaus</span></a><em>código fechado</em></span></div></li>
+      <li data-tec="Docker|Railway|Vercel|PostgreSQL|Next.js|TypeScript|Node.js"><h3>ZapDesk<span>2026</span></h3><p>Atendimento por WhatsApp para provedores de internet, com fila, chatbot e painel.</p><div class="pe"><span class="tec">Docker, Railway, Vercel, PostgreSQL, Next.js, TypeScript, Node.js</span><span class="vai"><a href="https://zapdesk-sigma.vercel.app" target="_blank" rel="noopener">Site<span class="so-leitor"> de ZapDesk</span></a><a href="https://github.com/matheussilvacydevs/zapdesk" target="_blank" rel="noopener">Código<span class="so-leitor"> de ZapDesk</span></a></span></div></li>
+      <li data-tec="Linux|PM2|Cloudflare|Node.js"><h3>Silver Wolf<span>2026</span></h3><p>Bot de WhatsApp com mais de 200 comandos, em processos separados num servidor Linux.</p><div class="pe"><span class="tec">Linux, PM2, Cloudflare, Node.js</span><span class="vai"><a href="https://silver-wolf-site.vercel.app" target="_blank" rel="noopener">Site<span class="so-leitor"> de Silver Wolf</span></a><em>código fechado</em></span></div></li>
+      <li data-tec="GitHub Actions|TypeScript|Node.js"><h3>Celestia<span>2026</span></h3><p>Biblioteca de WhatsApp para Node.js, fork da Baileys, publicada no npm.</p><div class="pe"><span class="tec">GitHub Actions, TypeScript, Node.js</span><span class="vai"><a href="https://github.com/matheussilvacydevs/celestia" target="_blank" rel="noopener">Código<span class="so-leitor"> de Celestia</span></a></span></div></li>
+      <li data-tec="GitHub Actions|Bash"><h3>Celestia Publisher<span>2026</span></h3><p>O workflow que confere de hora em hora se há versão nova da Celestia, testa e publica.</p><div class="pe"><span class="tec">GitHub Actions, Bash</span><span class="vai"><a href="https://github.com/DevzPlayer/celestia-publisher" target="_blank" rel="noopener">Código<span class="so-leitor"> de Celestia Publisher</span></a></span></div></li>
+      <li data-tec="Android|Kotlin|Firebase|Node.js"><h3>Society Bots<span>2026</span></h3><p>Aplicativo Android para criar bots, ligar, desligar e ver os logs no servidor.</p><div class="pe"><span class="tec">Android, Kotlin, Firebase, Node.js</span><span class="vai"><a href="https://github.com/matheussilvacydevs/SocietyBots" target="_blank" rel="noopener">Código<span class="so-leitor"> de Society Bots</span></a><a href="https://github.com/matheussilvacydevs/SocietyBots/releases/latest" target="_blank" rel="noopener">APK<span class="so-leitor"> de Society Bots</span></a></span></div></li>
+      <li data-tec="GitHub Actions|Docker|Node.js|Bash"><h3>Media Worker<span>2026</span></h3><p>Baixa e converte áudio e vídeo em lotes no GitHub Actions. Também roda como servidor em container.</p><div class="pe"><span class="tec">GitHub Actions, Docker, Node.js, Bash</span><span class="vai"><a href="https://github.com/matheussilvacydevs/silver-wolf-media-worker" target="_blank" rel="noopener">Código<span class="so-leitor"> de Media Worker</span></a></span></div></li>
+      <li data-tec="GitHub Actions|Linux|Android|Bash"><h3>Kernel do Galaxy M55<span>2026</span></h3><p>Código do kernel da Samsung com workflows que preparam a máquina, compilam e publicam.</p><div class="pe"><span class="tec">GitHub Actions, Linux, Android, Bash</span><span class="vai"><a href="https://github.com/matheussilvacydevs/SM-M556B_14_KERNEL-KERNELSU-NEXT" target="_blank" rel="noopener">Código<span class="so-leitor"> de Kernel do Galaxy M55</span></a></span></div></li>
+      <li data-tec="GitHub Actions|Linux|Android|Bash"><h3>Kernel do Galaxy A55<span>2026</span></h3><p>Kernel próprio para o Galaxy A55. O CI está pronto e falta o primeiro build.</p><div class="pe"><span class="tec">GitHub Actions, Linux, Android, Bash</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="PM2|Supabase|PostgreSQL|Next.js|TypeScript|Node.js"><h3>LinkFlow<span>2026</span></h3><p>Ajuda no networking do LinkedIn com IA. Nada sai sem a pessoa aprovar.</p><div class="pe"><span class="tec">PM2, Supabase, PostgreSQL, Next.js, TypeScript, Node.js</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="Supabase|Firebase|Android|Node.js"><h3>Nébula<span>2026</span></h3><p>Mensageiro que junta WhatsApp e Telegram numa lista só, com aplicativo Android.</p><div class="pe"><span class="tec">Supabase, Firebase, Android, Node.js</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="PM2|Node.js|Bash"><h3>PixAI API<span>2026</span></h3><p>API HTTP que pede imagens no PixAI, acompanha a tarefa e baixa o resultado.</p><div class="pe"><span class="tec">PM2, Node.js, Bash</span><span class="vai"><a href="https://github.com/matheussilvacydevs/pixai-api" target="_blank" rel="noopener">Código<span class="so-leitor"> de PixAI API</span></a></span></div></li>
+      <li data-tec="GitHub Actions|Linux|Bash|Node.js"><h3>Casa da Lareira<span>2026</span></h3><p>Laboratório de câmeras ao vivo: recebe RTSP, entrega em HLS no navegador e grava eventos.</p><div class="pe"><span class="tec">GitHub Actions, Linux, Bash, Node.js</span><span class="vai"><a href="https://github.com/DevzPlayer/Casa-da-Lareira" target="_blank" rel="noopener">Código<span class="so-leitor"> de Casa da Lareira</span></a></span></div></li>
+      <li data-tec="Vercel|PostgreSQL|Next.js|Node.js"><h3>Imported<span>2026</span></h3><p>Loja virtual com contas de cliente e banco PostgreSQL.</p><div class="pe"><span class="tec">Vercel, PostgreSQL, Next.js, Node.js</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="Vercel|Supabase|PostgreSQL|Next.js"><h3>Amazônia Preserva<span>2026</span></h3><p>Site educativo sobre queimadas, com quiz para jogar sozinho ou em grupo, ao vivo.</p><div class="pe"><span class="tec">Vercel, Supabase, PostgreSQL, Next.js</span><span class="vai"><a href="https://amazonia-preserva.vercel.app" target="_blank" rel="noopener">Site<span class="so-leitor"> de Amazônia Preserva</span></a><a href="https://github.com/matheussilvacydevs/amazonia-preserva" target="_blank" rel="noopener">Código<span class="so-leitor"> de Amazônia Preserva</span></a></span></div></li>
+      <li data-tec="Vercel|Next.js|TypeScript"><h3>Site da Silver Wolf<span>2026</span></h3><p>Catálogo de comandos, criador de figurinha e página dos jogos.</p><div class="pe"><span class="tec">Vercel, Next.js, TypeScript</span><span class="vai"><a href="https://silver-wolf-site.vercel.app" target="_blank" rel="noopener">Site<span class="so-leitor"> de Site da Silver Wolf</span></a><em>código fechado</em></span></div></li>
+      <li data-tec="Vercel|Next.js|TypeScript"><h3>Grupo Pool<span>2026</span></h3><p>Site institucional do Grupo Pool.</p><div class="pe"><span class="tec">Vercel, Next.js, TypeScript</span><span class="vai"><a href="https://grupopool.vercel.app" target="_blank" rel="noopener">Site<span class="so-leitor"> de Grupo Pool</span></a><a href="https://github.com/matheussilvacydevs/grupopool" target="_blank" rel="noopener">Código<span class="so-leitor"> de Grupo Pool</span></a></span></div></li>
+      <li data-tec="Vercel|Next.js|TypeScript"><h3>Vantech do Brasil<span>2025</span></h3><p>Site institucional de telecomunicações, energia e infraestrutura, com domínio próprio.</p><div class="pe"><span class="tec">Vercel, Next.js, TypeScript</span><span class="vai"><a href="https://www.vantechdobrasil.com.br" target="_blank" rel="noopener">Site<span class="so-leitor"> de Vantech do Brasil</span></a><a href="https://github.com/DevzPlayer/vantech-do-brasil" target="_blank" rel="noopener">Código<span class="so-leitor"> de Vantech do Brasil</span></a></span></div></li>
+      <li data-tec="PostgreSQL|Next.js|TypeScript"><h3>Pool Elétrica<span>2025</span></h3><p>Loja virtual de material elétrico.</p><div class="pe"><span class="tec">PostgreSQL, Next.js, TypeScript</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="Docker|PostgreSQL|Next.js|TypeScript|Node.js"><h3>WaChat<span>2026</span></h3><p>Painel de conversas do WhatsApp em tempo real.</p><div class="pe"><span class="tec">Docker, PostgreSQL, Next.js, TypeScript, Node.js</span></div></li>
+      <li data-tec="Android|JavaScript"><h3>Cartucho: A Guerra dos Consoles<span>2026</span></h3><p>Jogo de estúdio de games que começa numa garagem em 1983, com narração e APK.</p><div class="pe"><span class="tec">Android, JavaScript</span><span class="vai"><a href="https://silver-wolf-site.vercel.app/jogos" target="_blank" rel="noopener">Site<span class="so-leitor"> de Cartucho: A Guerra dos Consoles</span></a><em>código fechado</em></span></div></li>
+      <li data-tec="Android|JavaScript"><h3>Eclipse Zero<span>2026</span></h3><p>Jogo narrado de defesa de rede, com um terminal simulado.</p><div class="pe"><span class="tec">Android, JavaScript</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="JavaScript"><h3>Vortex Breach<span>2026</span></h3><p>Jogo de navegador sobre ataque e defesa na rede de uma empresa simulada.</p><div class="pe"><span class="tec">JavaScript</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="JavaScript"><h3>Furina Jogos<span>2026</span></h3><p>Minijogos em HTML para abrir dentro do Telegram.</p><div class="pe"><span class="tec">JavaScript</span><span class="vai"><a href="https://devzplayer.github.io/furina-jogos/" target="_blank" rel="noopener">Site<span class="so-leitor"> de Furina Jogos</span></a><a href="https://github.com/DevzPlayer/furina-jogos" target="_blank" rel="noopener">Código<span class="so-leitor"> de Furina Jogos</span></a></span></div></li>
+      <li data-tec="Android|SQLite"><h3>SIRE<span>2026</span></h3><p>Controle financeiro em kwanza para Android. O repositório traz a apresentação do projeto.</p><div class="pe"><span class="tec">Android, SQLite</span><span class="vai"><a href="https://github.com/matheussilvacydevs/sire" target="_blank" rel="noopener">Código<span class="so-leitor"> de SIRE</span></a></span></div></li>
+      <li data-tec=""><h3>Luminous<span>2026</span></h3><p>Plano de uma plataforma de ensino inclusiva para a rede pública. Por enquanto, só documentação.</p><div class="pe"><span class="tec"></span><span class="vai"><a href="https://github.com/matheussilvacydevs/Luminous" target="_blank" rel="noopener">Código<span class="so-leitor"> de Luminous</span></a></span></div></li>
+      <li data-tec=""><h3>Chrona<span>2026</span></h3><p>Conceito de aplicativo que recria como era um dia e um lugar do passado.</p><div class="pe"><span class="tec"></span><span class="vai"><a href="https://github.com/matheussilvacydevs/chrona" target="_blank" rel="noopener">Código<span class="so-leitor"> de Chrona</span></a></span></div></li>
+      <li data-tec="React|JavaScript"><h3>NextTube<span>2025</span></h3><p>Rascunho de um site de vídeos em React.</p><div class="pe"><span class="tec">React, JavaScript</span><span class="vai"><a href="https://github.com/DevzPlayer/NextTube" target="_blank" rel="noopener">Código<span class="so-leitor"> de NextTube</span></a></span></div></li>
+      <li data-tec="Next.js|React|TypeScript"><h3>Portfólios anteriores<span>2024</span></h3><p>As versões de antes desta página, em HTML, Next.js e Three.js.</p><div class="pe"><span class="tec">Next.js, React, TypeScript</span><span class="vai"><a href="https://github.com/matheussilvacydevs/PORTIFOLIO" target="_blank" rel="noopener">Código<span class="so-leitor"> de Portfólios anteriores</span></a></span></div></li>
+      <li data-tec="Firebase|MongoDB|Node.js"><h3>Okami Animes<span>2024</span></h3><p>Site de animes e mangás com servidor em Express e MongoDB.</p><div class="pe"><span class="tec">Firebase, MongoDB, Node.js</span></div></li>
+      <li data-tec="React|JavaScript"><h3>TI Sourcing<span>2024</span></h3><p>Site feito em React para a empresa TI Sourcing.</p><div class="pe"><span class="tec">React, JavaScript</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="SQL"><h3>Curso de SQL avançado<span>2024</span></h3><p>Exercícios do curso que concluí.</p><div class="pe"><span class="tec">SQL</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="HTML e CSS"><h3>Loja NFT<span>2024</span></h3><p>Estudo de página responsiva.</p><div class="pe"><span class="tec">HTML e CSS</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="Android|Kotlin|Firebase"><h3>AnimesEarth<span>2023</span></h3><p>Telas de abertura, login e cadastro de um aplicativo em Kotlin.</p><div class="pe"><span class="tec">Android, Kotlin, Firebase</span><span class="vai"><a href="https://github.com/matheussilvacydevs/animesearth" target="_blank" rel="noopener">Código<span class="so-leitor"> de AnimesEarth</span></a></span></div></li>
+      <li data-tec="JavaScript"><h3>Palavras cruzadas<span>2023</span></h3><p>Joguinho de palavras cruzadas no navegador.</p><div class="pe"><span class="tec">JavaScript</span><span class="vai"><a href="https://github.com/matheussilvacydevs/crosswords" target="_blank" rel="noopener">Código<span class="so-leitor"> de Palavras cruzadas</span></a></span></div></li>
+      <li data-tec="JavaScript"><h3>Jogo da velha<span>2023</span></h3><p>Jogo da velha para dois no navegador.</p><div class="pe"><span class="tec">JavaScript</span><span class="vai"><a href="https://github.com/matheussilvacydevs/Hash" target="_blank" rel="noopener">Código<span class="so-leitor"> de Jogo da velha</span></a></span></div></li>
+      <li data-tec="Android|Java|Firebase"><h3>WhyChat<span>2022</span></h3><p>Aplicativo de conversa em Java, feito para estudo.</p><div class="pe"><span class="tec">Android, Java, Firebase</span><span class="vai"><a href="https://github.com/matheussilvacydevs/WhyChat" target="_blank" rel="noopener">Código<span class="so-leitor"> de WhyChat</span></a></span></div></li>
+      <li data-tec="Android|Kotlin"><h3>YouTube em Kotlin<span>2022</span></h3><p>A interface do YouTube recriada para estudar Android.</p><div class="pe"><span class="tec">Android, Kotlin</span><span class="vai"><em>código fechado</em></span></div></li>
+      <li data-tec="Node.js"><h3>YamatoBot<span>2022</span></h3><p>Meu primeiro repositório: bot de WhatsApp para administrar grupos.</p><div class="pe"><span class="tec">Node.js</span><span class="vai"><a href="https://github.com/matheussilvacydevs/YamatoBot" target="_blank" rel="noopener">Código<span class="so-leitor"> de YamatoBot</span></a></span></div></li>
+    </ul>
+  </section>
+  <section class="faixa claro contato" id="contato" aria-labelledby="t-contato">
+    <svg class="margem-solta" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4efe6" d="M0 0v28c112 24 214 33 331 21 128-13 205-44 338-35 125 8 190 47 316 45 124-2 190-39 298-40 64-1 106 9 157 20V0Z"/></svg>
+    <h2 id="t-contato">Vamos conversar</h2>
+    <p>Tem uma vaga, um projeto ou uma infraestrutura para colocar de pé?</p>
+    <div class="botoes"><a class="botao botao-cheio" href="mailto:matheussilva706@hotmail.com">Mandar um e-mail</a><a class="botao botao-linha" href="https://www.linkedin.com/in/devstudding/" target="_blank" rel="noopener">LinkedIn</a><a class="botao botao-linha" href="https://github.com/matheussilvacydevs" target="_blank" rel="noopener">GitHub</a></div>
+  </section>
+</main>
+<div class="onda vira" style="--fundo-onda:#c79f73;--desvio:-120px" aria-hidden="true"></div>
+<footer class="rodape"><p>Manaus, Amazonas</p><p>Letras: Archivo e IM Fell DW Pica (licença OFL)</p><a href="https://github.com/matheussilvacydevs/matheussilvacydevs.github.io" target="_blank" rel="noopener">Código deste site</a><a href="#topo">Voltar ao topo</a></footer>
+<script type="module" src="/app.js?v=fe9c3d706a"></script>
+</body>
+</html>
