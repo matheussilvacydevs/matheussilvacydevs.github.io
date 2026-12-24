@@ -136,8 +136,8 @@ export const TEXTOS = {
       celestia: {
         nome: 'Celestia',
         resumo: 'Biblioteca de WhatsApp para Node.js que se publica sozinha no npm.',
-        texto: 'De hora em hora, um workflow compara a versão do código com a do npm. Se for nova, ele instala, compila, roda os testes e publica. Se não for, termina sem mexer em nada.',
-        planta: 'O código no GitHub é lido de hora em hora por um workflow, que instala, compila, testa e publica no npm.',
+        texto: 'Um workflow agendado compara a versão do código com a do npm. Se for nova, ele instala, compila, roda os testes e publica. Se não for, termina sem mexer em nada.',
+        planta: 'O código no GitHub é lido por um workflow agendado, que instala, compila, testa e publica no npm.',
         linhas: [
           [['Código', 'repositório da Celestia']],
           [['GitHub Actions', 'essa versão já está no npm?']],
@@ -146,7 +146,7 @@ export const TEXTOS = {
         ],
         fios: [[[0, 0]], [[0, 0], [0, 1], [0, 2]], [[0, 0], [1, 0], [2, 0]]],
         ficha: [
-          ['Gatilho', 'De hora em hora, ou na mão'],
+          ['Gatilho', 'Cron de hora em hora, ou na mão'],
           ['Trava', 'Uma execução por vez, no máximo 20 minutos'],
           ['Se o teste falhar', 'Nada é publicado'],
           ['Segredo', 'O token do npm fica no cofre do GitHub'],
@@ -327,8 +327,8 @@ export const TEXTOS = {
       celestia: {
         nome: 'Celestia',
         resumo: 'A WhatsApp library for Node.js that publishes itself to npm.',
-        texto: 'Every hour, a workflow compares the version in the code with the one on npm. If it is new, it installs, builds, runs the tests and publishes. If not, it stops without touching anything.',
-        planta: 'Every hour a workflow reads the code on GitHub, then installs, builds, tests and publishes it to npm.',
+        texto: 'A scheduled workflow compares the version in the code with the one on npm. If it is new, it installs, builds, runs the tests and publishes. If not, it stops without touching anything.',
+        planta: 'A scheduled workflow reads the code on GitHub, then installs, builds, tests and publishes it to npm.',
         linhas: [
           [['Code', 'Celestia repository']],
           [['GitHub Actions', 'is this version on npm yet?']],
@@ -337,7 +337,7 @@ export const TEXTOS = {
         ],
         fios: [[[0, 0]], [[0, 0], [0, 1], [0, 2]], [[0, 0], [1, 0], [2, 0]]],
         ficha: [
-          ['Trigger', 'Every hour, or by hand'],
+          ['Trigger', 'Hourly cron, or by hand'],
           ['Lock', 'One run at a time, 20 minutes at most'],
           ['If a test fails', 'Nothing gets published'],
           ['Secret', 'The npm token stays in GitHub’s vault'],
