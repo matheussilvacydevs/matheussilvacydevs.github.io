@@ -108,7 +108,7 @@ export const TEXTOS = {
         ],
         usa: 'Fila por setor, transferência entre atendentes, chatbot com menu editável e segunda via do boleto puxada do sistema do provedor (IXC ou SGP).',
         links: { site: 'Ver a demonstração', codigo: 'Ver o código' },
-        alt: 'Página do ZapDesk com a tela de atendimento: lista de conversas e chatbot respondendo',
+        alt: 'Tela de atendimento do ZapDesk: o cliente avisa que a internet caiu e o chatbot responde',
         altCel: 'ZapDesk aberto no celular',
       },
       silver: {
@@ -299,7 +299,7 @@ export const TEXTOS = {
         ],
         usa: 'Queues per department, transfers between agents, a chatbot with an editable menu and invoice copies pulled from the provider’s own system (IXC or SGP).',
         links: { site: 'See the demo', codigo: 'See the code' },
-        alt: 'ZapDesk page with the support screen: conversation list and chatbot replying',
+        alt: 'ZapDesk support screen: a customer says the internet is down and the chatbot replies',
         altCel: 'ZapDesk on a phone',
       },
       silver: {
