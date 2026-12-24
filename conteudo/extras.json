@@ -1,1 +1,24 @@
-{ "onibusApk": null, "onibusRelease": null, "onibusFotos": [] }
+{
+  "onibusApk": "https://github.com/matheussilvacydevs/onibus-manaus/releases/latest",
+  "onibusRelease": "https://github.com/matheussilvacydevs/onibus-manaus/releases/latest",
+  "onibusFotos": [
+    {
+      "nome": "onibus-linha",
+      "larguras": [
+        640,
+        1280
+      ],
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "nome": "onibus-app",
+      "larguras": [
+        320,
+        640
+      ],
+      "w": 640,
+      "h": 1211
+    }
+  ]
+}
