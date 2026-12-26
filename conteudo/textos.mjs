@@ -11,7 +11,8 @@ export const LINKS = {
 export const NO_AR = [
   { nome: 'Ônibus Manaus', onde: 'Vercel', url: 'https://onibus-manaus.vercel.app', img: 'https://onibus-manaus.vercel.app/icon.png' },
   { nome: 'ZapDesk', onde: 'Vercel', url: 'https://zapdesk-sigma.vercel.app', img: 'https://zapdesk-sigma.vercel.app/icon.svg' },
-  { nome: 'Silver Wolf', onde: 'Vercel', url: 'https://silver-wolf-site.vercel.app', img: 'https://silver-wolf-site.vercel.app/icon.svg' },
+  { nome: 'Silver Wolf', onde: 'Vercel', url: 'https://silver-wolf-site.vercel.app', img: 'https://silver-wolf-site.vercel.app/favicon.ico' },
+  { nome: 'RF Imported', onde: { pt: 'domínio próprio', en: 'own domain' }, url: 'https://www.rfimported.com.br', img: 'https://www.rfimported.com.br/icone.png' },
   { nome: 'Amazônia Preserva', onde: 'Vercel', url: 'https://amazonia-preserva.vercel.app' },
   { nome: 'Grupo Pool', onde: 'Vercel', url: 'https://grupopool.vercel.app', img: 'https://grupopool.vercel.app/favicon.ico' },
   { nome: 'Vantech do Brasil', onde: { pt: 'domínio próprio', en: 'own domain' }, url: 'https://www.vantechdobrasil.com.br', img: 'https://www.vantechdobrasil.com.br/favicon.ico' },
